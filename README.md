@@ -5,22 +5,22 @@ Este repositório é destinado exclusivamente à distribuição dos instaladores
 - [Página oficial e downloads](https://champmarket.app/champ-play)
 - [Publicações / Releases](https://github.com/lojavirtualidle-ChampMarket/champ-play-downloads/releases)
 
-## Champ Play Android 0.4.4 Beta
+## Champ Play Android 0.4.9 Beta
 
 - Android 8.0 ou superior; arquitetura ARM64 (`arm64-v8a`).
-- [Baixar APK oficial](https://github.com/lojavirtualidle-ChampMarket/champ-play-downloads/releases/download/v0.4.4/Champ-Play-v0.4.4-gecko-beta.apk).
-- Tamanho: 203.328.720 bytes (aprox. 203 MB).
-- SHA-256: `920f931064b4dae46f119ed2ffbe09e3840636a5e087630eb56851c274376f62`.
+- [Baixar APK oficial](https://github.com/lojavirtualidle-ChampMarket/champ-play-downloads/releases/download/v0.4.9/Champ-Play-v0.4.9-gecko-beta.apk).
+- Tamanho: 203.361.289 bytes (aprox. 203 MB).
+- SHA-256: `9f7ffcc6f9ebd7082154acd8cfc5af8474df45cb1bfc18aea557415b12a11565`.
 - Certificado de assinatura SHA-256: `96b4f3755982d8647a429ab489cbfaa4719dd3a185900377ad3cb81917b3ab23`.
 
 Instale apenas o APK oficial. Quem usava o Android 0.3.x precisa instalar a nova identidade de aplicativo uma única vez. A conta e os dias de assinatura permanecem; os perfis de jogo locais não migram automaticamente. Quem já instalou 0.4.x pode atualizar por cima.
 
-## Champ Play Windows 0.2.1 Beta
+## Champ Play Windows 0.2.6 Beta
 
 - Windows 10 ou 11 (64 bits, x64).
-- [Baixar instalador oficial](https://github.com/lojavirtualidle-ChampMarket/champ-play-downloads/releases/download/windows-v0.2.1/Champ-Play-Windows-0.2.1-Setup.exe).
-- Tamanho: 116.542.628 bytes (aprox. 116 MB).
-- SHA-256: `2b67b98f9c971f977b70c09408f24472ee99b019716ede3820046a8984e1953a`.
+- [Baixar instalador oficial](https://github.com/lojavirtualidle-ChampMarket/champ-play-downloads/releases/download/windows-v0.2.6/Champ-Play-Windows-0.2.6-Setup.exe).
+- Tamanho: 116.560.627 bytes (aprox. 116 MB).
+- SHA-256: `6317b989c576ff583f32965885911d405d129b9de4eae7e8c36c370f8c30c4cb`.
 
 Versão experimental em validação no Windows. O instalador ainda não tem certificado Authenticode; mantenha a proteção do sistema ativa. Feche a versão anterior antes de executar o instalador. As versões atuais usam o novo catálogo assinado `updates-v2.json`, com verificação de integridade antes de instalar uma atualização. A instalação requer confirmação. O catálogo antigo e as releases anteriores permanecem disponíveis para compatibilidade.
 
