@@ -5,12 +5,12 @@ Este repositório é destinado exclusivamente à distribuição dos instaladores
 - [Página oficial e downloads](https://champmarket.app/champ-play)
 - [Publicações / Releases](https://github.com/lojavirtualidle-ChampMarket/champ-play-downloads/releases)
 
-## Champ Play Android 0.4.9 Beta
+## Champ Play Android 0.4.10 Beta
 
 - Android 8.0 ou superior; arquitetura ARM64 (`arm64-v8a`).
-- [Baixar APK oficial](https://github.com/lojavirtualidle-ChampMarket/champ-play-downloads/releases/download/v0.4.9/Champ-Play-v0.4.9-gecko-beta.apk).
-- Tamanho: 203.361.289 bytes (aprox. 203 MB).
-- SHA-256: `9f7ffcc6f9ebd7082154acd8cfc5af8474df45cb1bfc18aea557415b12a11565`.
+- [Baixar APK oficial](https://github.com/lojavirtualidle-ChampMarket/champ-play-downloads/releases/download/v0.4.10/Champ-Play-v0.4.10-gecko-beta.apk).
+- Tamanho: 203.377.872 bytes (aprox. 203 MB).
+- SHA-256: `4ac8084db612458bc8e7acc64c7a5c418ecfc6cf3f9ad051374760a28b93e004`.
 - Certificado de assinatura SHA-256: `96b4f3755982d8647a429ab489cbfaa4719dd3a185900377ad3cb81917b3ab23`.
 
 Instale apenas o APK oficial. Quem usava o Android 0.3.x precisa instalar a nova identidade de aplicativo uma única vez. A conta e os dias de assinatura permanecem; os perfis de jogo locais não migram automaticamente. Quem já instalou 0.4.x pode atualizar por cima.
